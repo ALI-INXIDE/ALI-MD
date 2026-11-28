@@ -6,7 +6,7 @@ databases:
 
 services:
   - type: web
-    name: black-hat-md
+    name: ali-md
     runtime: node
     plan: free
     buildCommand: npm install
@@ -18,7 +18,7 @@ services:
       - key: MODE
         value: public
       - key: TIME_ZONE
-        value: Africa/Nairobi
+        value: Asia/Karachi
       - key: AUTO_LIKE_STATUS
         value: "true"
       - key: AUTO_READ_STATUS
