@@ -5,13 +5,13 @@ databases:
     user: ali_md
 
 services:
-  - type: worker          # <--- web
+  - type: worker          # <--- 'web' 
     name: ali-md
     runtime: node
     plan: free
     buildCommand: npm install
     startCommand: npm start
-    # healthCheckPath: /health  <--- 
+    # healthCheckPath: /health  <--- Is 
     envVars:
       - key: SESSION_ID
         sync: false
